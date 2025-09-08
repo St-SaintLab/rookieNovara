@@ -1,0 +1,310 @@
+<!doctype html>
+<!-- index.html (updated: About Us and Testimonial sections inserted; no other changes) -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Novara Estates — premium real estate listings, modern homes and property services." />
+  <meta name="theme-color" content="#e9eef1" />
+  <title>Novara Estates — Homes That Match</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo" aria-label="Novara Estates">
+        <a href="index.html" class="logo__link">Novara Estates</a>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="properties.html" id="navRealEstate">Properties</a></li>
+          <li><a href="#about" id="navAbout">About</a></li>
+          <li><a href="#gallery" id="navGallery">Gallery</a></li>
+        </ul>
+      </nav>
+      <!-- Sign-up removed -->
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- HERO: full viewport background; search posts to properties.html -->
+    <section class="hero" aria-label="Landing hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero__inner" id="heroInner">
+        <div class="hero__content">
+          <p class="eyebrow">Your Dream Home Awaits</p>
+          <h1 class="hero__title animate-onload">Homes <span class="hero__title--accent">That Match</span></h1>
+          <p class="hero__lead">Better Homes &amp; Gardens encourages its clients to expect more from their realtor and promises they'll rise to the challenge.</p>
+
+          <!-- Search form: submits to properties.html?q=... -->
+          <form class="hero__search" id="heroSearch" action="properties.html" method="get" aria-label="Search properties">
+            <input id="searchInput" name="q" type="text" placeholder="Search city, neighborhood, or zip" aria-label="Search input" />
+            <button id="searchBtn" type="submit" class="btn btn--dark" aria-label="Search">Search</button>
+          </form>
+        </div>
+
+        <div class="hero__image-wrap">
+          <img src="assets/hero.jpg" alt="Modern building hero" class="hero__image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners / trust logos - scattered PNGs -->
+    <section class="partners">
+      <div class="properties__header">
+        <h3 class="section-title--small">Trusted Partnership</h3>
+      </div>
+      <div class="container partners__inner" aria-hidden="true">
+        <img src="assets/logo1.jpg" class="partner scattered s1" alt="logo 1">
+        <img src="assets/logo2.jpg" class="partner scattered s2" alt="logo 2">
+        <img src="assets/logo3.jpg" class="partner scattered s3" alt="logo 3">
+        <img src="assets/logo4.jpg" class="partner scattered s4" alt="logo 4">
+        <img src="assets/logo5.jpg" class="partner scattered s5" alt="logo 5">
+      </div>
+    </section>
+
+    <!-- Stats band -->
+    <section class="stats-band">
+      <div class="container stats-band__inner">
+        <div class="stats-band__content animate-on-scroll">
+          <h2 class="section-title">Our Experience</h2>
+          <p class="section-sub">With 15+ years of experience we are ready to help you. Expectant is a pixel-perfect theme crafted for startups and businesses.</p>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num" data-target="100">0</div>
+              <div class="stat__label">Properties For Sale</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-target="43000">0</div>
+              <div class="stat__label">Customers Served</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-target="30">0</div>
+              <div class="stat__label">Cities</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="stats-band__sidebar" aria-hidden="true">With 15 Years of experience we are ready to help you</aside>
+      </div>
+    </section>
+
+    <!-- PROPERTIES summary block on landing -->
+    <section class="properties section container">
+      <div class="properties__header">
+        <div>
+          <h2 class="section-title--small">Our Properties</h2>
+          <p class="muted">Better Homes &amp; Gardens encourages its clients to expect more from their realtor and promises they'll rise to the challenge.</p>
+        </div>
+        <div><a id="openAllProperties" class="btn btn--dark" href="properties.html">Explore</a></div>
+      </div>
+
+      <div class="properties__grid" id="landingPropertiesGrid">
+        <!-- Landing property cards (three) - More info triggers modal with contact controls -->
+        <article class="property-card animate-on-scroll" data-id="1">
+          <div class="price-ribbon">$330,000</div>
+          <img src="assets/property1.jpg" alt="Modern house exterior" />
+          <div class="property-card__body">
+            <h4>New York, Brooklyn</h4>
+            <p class="muted">3 beds • 2 baths • 2500 sqft</p>
+            <button class="btn btn--small moreinfo-btn" data-id="1">More info</button>
+          </div>
+        </article>
+
+        <article class="property-card animate-on-scroll" data-id="2">
+          <div class="price-ribbon">$640,000</div>
+          <img src="assets/property2.jpg" alt="Luxury villa" />
+          <div class="property-card__body">
+            <h4>Los Angeles, Acton</h4>
+            <p class="muted">4 beds • 3 baths • 3500 sqft</p>
+            <button class="btn btn--small moreinfo-btn" data-id="2">More info</button>
+          </div>
+        </article>
+
+        <article class="property-card animate-on-scroll" data-id="3">
+          <div class="price-ribbon">$880,000</div>
+          <img src="assets/property3.jpg" alt="Coastal home" />
+          <div class="property-card__body">
+            <h4>Chicago, Uptown</h4>
+            <p class="muted">5 beds • 4 baths • 4200 sqft</p>
+            <button class="btn btn--small moreinfo-btn" data-id="3">More info</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose section">
+      <div class="container">
+        <h3 class="small-muted">What We Do</h3>
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="muted">At Novara Estates we believe finding the perfect home is more than just a transaction — it's about the people and the community that make a house a home.</p>
+
+        <div class="features-grid">
+          <div class="feature animate-on-scroll" data-feature="guarantee">
+            <img src="assets/feature1.jpg" alt="Guarantee image" />
+            <h4>Our Guarantee</h4>
+            <p class="muted">We provide best services with guarantee. Our team works closely with you.</p>
+            <button class="btn btn--small feature-more" data-feature="guarantee">More info</button>
+          </div>
+
+          <div class="feature animate-on-scroll" data-feature="bestprice">
+            <img src="assets/feature2.jpg" alt="Best price image" />
+            <h4>Best Price</h4>
+            <p class="muted">We provide the best price with customer satisfaction as priority.</p>
+            <button class="btn btn--small feature-more" data-feature="bestprice">More info</button>
+          </div>
+
+          <div class="feature animate-on-scroll" data-feature="process">
+            <img src="assets/feature3.jpg" alt="Process image" />
+            <h4>Our Process</h4>
+            <ol class="muted">
+              <li>Choose your type</li>
+              <li>See the property directly</li>
+            </ol>
+            <button class="btn btn--small feature-more" data-feature="process">More info</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US (inserted without changing anything else) -->
+    <section id="about" class="section container" aria-label="About Us">
+      <div class="about-inner">
+        <h2 class="section-title">About Us</h2>
+        <p class="muted">Novara Estates is dedicated to connecting people with exceptional properties. With years of experience in residential and commercial real estate, we deliver personalized service and trusted market expertise to every client. Our mission is to make property search and ownership simple, transparent, and rewarding.</p>
+
+        <div class="about-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px">
+          <div>
+            <h4>Our Vision</h4>
+            <p class="muted">To be the most trusted real estate brand delivering outstanding client experiences.</p>
+          </div>
+          <div>
+            <h4>Our Values</h4>
+            <ul class="muted">
+              <li>Client-first service</li>
+              <li>Transparency and integrity</li>
+              <li>Local market expertise</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (inserted without changing anything else) -->
+    <section id="testimonials" class="testimonials section container" aria-label="Testimonials">
+      <h3 class="section-title">Testimonial</h3>
+      <p class="muted">What our clients say about Novara Estates.</p>
+
+      <div class="testimonials__list" id="testimonialsList" role="list">
+        <article class="testimonial-card animate-on-scroll" role="listitem">
+          <img src="assets/avatar1.jpg" alt="Jason Keys avatar" class="avatar" />
+          <h4>Jason Keys</h4>
+          <p class="muted small">Chicago</p>
+          <p class="testimonial__text">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Professional and responsive throughout the purchase process."</p>
+        </article>
+
+        <article class="testimonial-card animate-on-scroll" role="listitem">
+          <img src="assets/avatar2.jpg" alt="Donald Leary avatar" class="avatar" />
+          <h4>Donald Leary</h4>
+          <p class="muted small">New York</p>
+          <p class="testimonial__text">"Excellent service and prompt communication. They helped us find the perfect home."</p>
+        </article>
+
+        <article class="testimonial-card animate-on-scroll" role="listitem">
+          <img src="assets/avatar3.jpg" alt="Kenneth Lord avatar" class="avatar" />
+          <h4>Kenneth Lord</h4>
+          <p class="muted small">Washington DC</p>
+          <p class="testimonial__text">"Highly professional team — highly recommended. Smooth closing and great support."</p>
+        </article>
+
+        <article class="testimonial-card animate-on-scroll" role="listitem">
+          <img src="assets/avatar4.jpg" alt="Vernon Leaves avatar" class="avatar" />
+          <h4>Vernon Leaves</h4>
+          <p class="muted small">Los Angeles</p>
+          <p class="testimonial__text">"Made purchasing a home simple and stress-free." </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY (moved before newsletter earlier) -->
+    <section id="gallery" class="section container">
+      <h2 class="section-title--small">Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/property1.jpg" alt="gallery 1">
+        <img src="assets/property2.jpg" alt="gallery 2">
+        <img src="assets/property3.jpg" alt="gallery 3">
+      </div>
+    </section>
+
+    <!-- NEWSLETTER (subscribe) -->
+    <section class="newsletter section container" id="contact">
+      <h2 class="section-title">Subscribe Our Newsletter</h2>
+      <form class="newsletter__form" id="newsletterForm" aria-label="Subscribe to newsletter">
+        <label class="visually-hidden" for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+
+        <label class="visually-hidden" for="email">Your email</label>
+        <input id="email" name="email" type="email" placeholder="Your email" required />
+
+        <button class="btn btn--dark" type="submit">Subscribe</button>
+        <div class="newsletter__msg" aria-live="polite"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- PROPERTY / FEATURE MODAL (used on index) -->
+  <div id="modalOverlay" class="modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="properties.html" id="footerRealEstate">Real Estate</a></li>
+          <li><a href="#contact" id="footerManagement">Property Management</a></li>
+          <li><a href="#contact" id="footerConsultancy">Consultancy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#gallery" id="footerGallery">Gallery</a></li>
+          <li><a href="#" id="footerGuides">Guides</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about" id="footerAbout">About us</a></li>
+          <li><a href="#" id="footerCareers">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <span class="logo logo--small">Novara Estates</span>
+        <small>© <span id="year"></span> Novara Estates. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

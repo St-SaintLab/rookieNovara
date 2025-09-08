@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Novara Estates — Properties</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="index.html" class="logo__link">Novara Estates</a></div>
+      <nav class="nav"><ul class="nav__list">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <div class="properties-page__header">
+        <h2 class="section-title--small">Properties</h2>
+        <div class="properties-page__controls">
+          <div class="filter-group" role="tablist" aria-label="Property categories">
+            <button class="filter-btn active" data-cat="All">All</button>
+            <button class="filter-btn" data-cat="Popular">Popular</button>
+            <button class="filter-btn" data-cat="Private House">Private House</button>
+            <button class="filter-btn" data-cat="Executive Hotel">Executive Hotel</button>
+            <button class="filter-btn" data-cat="Private Room">Private Room</button>
+            <button class="filter-btn" data-cat="Apartments">Apartments</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="propertiesList" class="properties__grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- shared modal -->
+  <div id="modalOverlay" class="modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- properties dataset + logic -->
+  <script src="properties.js"></script>
+</body>
+</html>
